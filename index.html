@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAISHNAVI</title>
+</head>
+
+<body style="margin:0;font-family:Georgia;background:#0b0b0b;color:#fff;">
+
+<!-- PASSWORD -->
+<div id="lock" style="height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+  <h2>🔒 Password Protected</h2>
+  <input id="pass" type="password" placeholder="Password टाका" style="padding:10px;">
+  <button onclick="checkPass()" style="margin-top:15px;">Open</button>
+  <p id="perr" style="color:red;"></p>
+</div>
+
+<!-- QUESTION 1 -->
+<div id="q1" style="display:none;text-align:center;padding-top:60px;">
+<h3>माझी आवडती dish?</h3>
+<button onclick="q1check(false)">पावभाजी 🌹</button><br><br>
+<button onclick="q1check(false)">वडापाव ❤️</button><br><br>
+<button onclick="q1check(false)">पुरीभाजी 💕</button><br><br>
+<button onclick="q1check(true)">तुझं डोकं ❤️‍🩹</button>
+<p id="q1err" style="color:red;"></p>
+</div>
+
+<!-- QUESTION 2 -->
+<div id="q2" style="display:none;text-align:center;padding-top:60px;">
+<h3>मला सगळ्यात जास्त आवडणारी व्यक्ती?</h3>
+<button onclick="q2check(true)">तूच 🫂</button><br><br>
+<button onclick="q2check(false)">आत्याचा मुलगा 🌹</button><br><br>
+<button onclick="q2check(false)">मोठा दाजी ❤️</button><br><br>
+<button onclick="q2check(false)">आजोबांचा नातू 💞</button>
+<p id="q2err" style="color:red;"></p>
+</div>
+
+<!-- FINAL MESSAGE -->
+<div id="final" style="display:none;padding:25px;line-height:1.8;">
+<p>
+बस नही पडना था प्यार मे किसी के...🫂 ||2||<br>
+क्यूकी पता था आखिर मे दिल तुटेगा मेरा💔<br><br>
+
+पर नादान थी मे, दिल आया उसपे<br>
+और पागल सी होगयी प्यार मे उस शक्स के🌹<br><br>
+
+और वहीं हुआ......<br><br>
+
+उसकी चार प्रेम कि बातो ने मुझे पागल बना दिया.<br>
+दिखाकर झुटे सपने मुझे अपना बना लिया 🥺<br><br>
+
+और बितते गये कुछ साल यूही,<br>
+प्यार उसका होगया कम. ||2|| 💔<br>
+अब पसंद उसकी बदल गयी,<br>
+येह सोच कर भिखरने लगे हम 💕❤️‍🩹<br><br>
+
+सच्चा प्यार करनेवाला इंसान<br>
+1 दिन भी बिन बात करे रेह नही पाता..<br>
+मन नही लगता उसके बगैर....🥺<br><br>
+
+और वो शक्स मुझे यूही केहता ह कि<br>
+4-5 दिन अगर बात ना हुई<br>
+तो कोई मर नही जाता.. 🥺<br><br>
+
+चूर चूर कर बिखरा दिया मुझे...<br>
+उसने मुडके तक ना देखा<br>
+की चूर चूर कर बिखर गई मे<br>
+उसने हालात तक ना पूछा.. 💔🧿🫂<br><br>
+
+और फिर भी दिल बस उसको पुकारता आया और वो...<br>
+किसी और लडकी के लिये मुझे ठुकारता गया.. 🧿💔<br><br>
+
+पकड कर गैर लडकी का हाथ<br>
+चिपक कर उसके बदन को ||2||<br>
+बस दिल को मेरे उसने चीर दिया 💔<br><br>
+
+रोती गिडगीडाती हुए समझाया उसको<br>
+मत कर मुझे दर्द हो राहा हे ||2||<br>
+और फिर भी वो मुझे उसी हालाथ छोड गया ||2||💔🫂<br><br>
+
+I know तू मला खूप ignore करतो 😔  
+माझं प्रेम कमी नाही झालंय…  
+तू मला promise दिल होतंस आठवतंय का  
+“जोपर्यंत मी सोबत आहे तोवर तू मला सोडून जाणार नाही”  
+</p>
+
+<p style="text-align:right;">— <b>VAISHNAVI</b></p>
+</div>
+
+<script>
+function checkPass(){
+  const p="vaishu1306";
+  const i=document.getElementById("pass").value;
+  if(i===p){
+    document.getElementById("lock").style.display="none";
+    document.getElementById("q1").style.display="block";
+  } else {
+    document.getElementById("perr").innerText="Wrong password 💔";
+  }
+}
+
+function q1check(ok){
+  if(ok){
+    document.getElementById("q1").style.display="none";
+    document.getElementById("q2").style.display="block";
+  } else {
+    document.getElementById("q1err").innerText="Wrong answer";
+  }
+}
+
+function q2check(ok){
+  if(ok){
+    document.getElementById("q2").style.display="none";
+    document.getElementById("final").style.display="block";
+  } else {
+    document.getElementById("q2err").innerText="Wrong answer";
+  }
+}
+</script>
+
+</body>
+</html>
